@@ -16,6 +16,8 @@ already has.
 npm install fhir-structuremap-js fhirpath
 ```
 
+fhirpath 3 to 6 are supported; fhirpath 6 needs Node 20+ and is stricter about types.
+
 `fhirpath` is a peer dependency — bring your own version (or any object with a
 compatible `evaluate(resource, expression, env)` signature).
 

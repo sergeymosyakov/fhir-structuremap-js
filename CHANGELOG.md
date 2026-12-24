@@ -4,6 +4,12 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-24
+
+### Changed
+- `peerDependencies.fhirpath` also accepts `^6.0.0` (tested against 6.0.0).
+- fhirpath 6 itself is stricter (no string-to-number coercion, `iif()` rejects a collection, comparing incompatible units returns empty): review map expressions before upgrading. It needs Node 20+; on Node 18 stay on fhirpath 5.
+
 ## [1.2.1] - 2026-09-03
 
 ### Fixed
